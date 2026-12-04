@@ -165,7 +165,12 @@ function ChatInterface({ signOut, user }) {
             placeholder="メッセージを入力..."
             disabled={loading}
             onKeyDown={(e) => {
-              if (e.key === 'Enter' && !e.shiftKey) {
+              if (
+                e.key === 'Enter' &&
+                !e.shiftKey &&
+                !e.nativeEvent.isComposing &&
+                e.nativeEvent.keyCode !== 229
+              ) {
                 e.preventDefault();
                 handleSubmit(e);
               }
