@@ -17,12 +17,13 @@
     "UV_LINK_MODE": "copy",
     // 第7回: Terraform の更新確認を止める・AWS の既定リージョン
     "CHECKPOINT_DISABLE": "1",
-    "AWS_REGION": "us-east-1"
+    "AWS_REGION": "us-east-1",
+    "GEMINI_API_KEY": "${localEnv:GEMINI_API_KEY}"
   },
   // Codespaces 作成時に登録を促すシークレット
   "secrets": {
     "GEMINI_API_KEY": {
-      "description": "Google AI Studio で発行した Gemini API キー",
+      "description": "hogehoge",
       "documentationUrl": "https://aistudio.google.com/apikey"
     }
   },
